@@ -162,5 +162,14 @@ CREATE TABLE MaintainActor (
   CONSTRAINT CK_MaintainActor_Action CHECK (maintenance_action IN ('ADD','UPDATE'))
 );
 GO
+
+/* Lab 11 B3: one index for the project.
+   CREATE INDEX IX_Rental_Customer ON Rental (customer_id);
+   We chose Rental.customer_id because the app searches and joins on it
+   every time it counts a customer's active links, works out their balance
+   owed, or lists their rentals, and no existing index starts with that
+   column (the unique constraints on Rental start with rental_id). */
+CREATE INDEX IX_Rental_Customer ON Rental (customer_id);
+GO
 PRINT N'Team 06 corrected schema created.';
 GO
