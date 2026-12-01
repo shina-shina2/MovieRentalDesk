@@ -1,6 +1,6 @@
 namespace MovieRentalDesk;
 
-// One button for each screen. Movie-Actor, Rental and Reports are empty for now.
+// One button for each employee screen.
 public partial class MainMenuForm : Form
 {
     public MainMenuForm()
@@ -20,16 +20,16 @@ public partial class MainMenuForm : Form
 
     private void btnMovieActor_Click(object sender, EventArgs e)
     {
-        new PlaceholderForm("Movie-Actor").ShowDialog();
+        new MovieActorForm().ShowDialog();
     }
 
     private void btnRental_Click(object sender, EventArgs e)
     {
-        new PlaceholderForm("Rental").ShowDialog();
+        new RentalForm().ShowDialog();
     }
 
     private void btnReports_Click(object sender, EventArgs e)
     {
-        new PlaceholderForm("Reports").ShowDialog();
+        new ReportsForm().ShowDialog();
     }
 }
