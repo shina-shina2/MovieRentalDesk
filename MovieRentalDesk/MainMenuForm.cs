@@ -1,7 +1,6 @@
-
 namespace MovieRentalDesk;
 
-// Main menu for employee screens.
+// One button for each employee screen.
 public partial class MainMenuForm : Form
 {
     public MainMenuForm()
