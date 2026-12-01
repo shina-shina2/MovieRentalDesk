@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MovieRentalDesk")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+311c4161f23ca038780f4794400710a6c6621908")]
 [assembly: System.Reflection.AssemblyProductAttribute("MovieRentalDesk")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MovieRentalDesk")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

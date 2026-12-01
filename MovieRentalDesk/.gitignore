@@ -10,3 +10,9 @@
 # Temporary files
 *.tmp
 *.log
+
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
