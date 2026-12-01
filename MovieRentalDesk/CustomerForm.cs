@@ -210,14 +210,25 @@ public partial class CustomerForm : Form
             "AND expire_time > GETDATE() AND manually_expired_at IS NULL",
             Db.P("@id", SqlDbType.Int, 4, id)));
 
-        string warning = "";
+
         if (activeLinks > 0)
-            warning = " " + name + " still has " + activeLinks + " active link(s). They will no longer be able to rent.";
+        {
+            MessageBox.Show(
+                $"{name} still has {activeLinks} active streaming link(s). " +
+                "Expire these links before deactivating the customer.",
+                "Cannot Deactivate",
+                MessageBoxButtons.OK,
+                MessageBoxIcon.Warning
+            );
+            return;
+        }
 
         var answer = MessageBox.Show(
-            "Deactivate " + name + "?" + warning,
-            "Deactivate customer",
-            MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+        "Deactivate " + name + "?",
+        "Deactivate customer",
+        MessageBoxButtons.YesNo,
+        MessageBoxIcon.Question);
+
         if (answer != DialogResult.Yes)
             return;
 
